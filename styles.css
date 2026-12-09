@@ -1,0 +1,354 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+header {
+    background-color: #101828;
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 1.2rem 5%;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #00c2ff;
+}
+
+/* MENU */
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c2ff;
+}
+
+/* HOME */
+
+.home {
+    min-height: 85vh;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 5%;
+
+    gap: 3rem;
+    background-color: #e8f7ff;
+}
+
+.home-conteudo {
+    flex: 1;
+}
+
+.home-conteudo h1 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    color: #101828;
+    margin-bottom: 1.5rem;
+}
+
+.home-conteudo p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+.home-imagem {
+    flex: 1;
+}
+
+.home-imagem img {
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+
+    padding: 0.9rem 1.5rem;
+    border-radius: 0.5rem;
+
+    text-decoration: none;
+}
+
+.botao:hover {
+    background-color: #0056b3;
+}
+
+/* SOBRE NÓS */
+
+.sobre {
+    padding: 5rem 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.sobre h2,
+.servicos h2,
+.depoimentos h2,
+.contato h2 {
+    font-size: 2.2rem;
+    margin-bottom: 2rem;
+    color: #101828;
+}
+
+.sobre p {
+    max-width: 55rem;
+    margin: 1rem auto;
+    font-size: 1.1rem;
+}
+
+/* SERVIÇOS */
+
+.servicos {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.servicos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+
+    gap: 1.5rem;
+}
+
+.servico {
+    background-color: white;
+    padding: 2rem;
+
+    border-radius: 0.8rem;
+
+    box-shadow: 0 0.2rem 0.8rem
+        rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.servico:hover {
+    transform: translateY(-0.4rem);
+}
+
+.servico h3 {
+    color: #007bff;
+    margin-bottom: 1rem;
+}
+
+/* DEPOIMENTOS */
+
+.depoimentos {
+    background-color: #e8f7ff;
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.depoimentos-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+
+    gap: 1.5rem;
+}
+
+.depoimento {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 0.8rem;
+}
+
+.depoimento p {
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.depoimento h3 {
+    color: #007bff;
+}
+
+.depoimento span {
+    color: #777;
+}
+
+/* CONTATO */
+
+.contato {
+    padding: 5rem 5%;
+    background-color: white;
+    text-align: center;
+}
+
+.contato-conteudo {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+
+    gap: 3rem;
+    text-align: left;
+}
+
+.informacoes,
+form {
+    flex: 1;
+}
+
+.informacoes p {
+    margin: 1rem 0;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 1rem;
+
+    border: 0.08rem solid #ccc;
+    border-radius: 0.4rem;
+
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+button {
+    padding: 1rem;
+    border: none;
+
+    background-color: #007bff;
+    color: white;
+
+    border-radius: 0.4rem;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* RODAPÉ */
+
+footer {
+    background-color: #101828;
+    color: white;
+
+    text-align: center;
+    padding: 1.5rem;
+}
+
+/* RESPONSIVIDADE */
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    header {
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    nav ul {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home {
+        min-height: auto;
+        padding: 4rem 5%;
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        width: 100%;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+
+    .home {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-conteudo h1 {
+        font-size: 2rem;
+    }
+
+    .home-imagem {
+        width: 100%;
+    }
+
+    .sobre,
+    .servicos,
+    .depoimentos,
+    .contato {
+        padding: 3rem 5%;
+    }
+
+    .contato-conteudo {
+        flex-direction: column;
+    }
+
+    form,
+    .informacoes {
+        width: 100%;
+    }
+
+}
